@@ -1,16 +1,19 @@
 # Vaheraport
 
-Funktsionaalsed ja mittefunktsionaalsed nõuded:
-•	Tarkvara peab olema veebipõhine
-•	Süsteem peab võimaldama kasutajal lisada kuulutusi
-•	Kasutaja lisatud kuulutused salvestatakse andmebaasi
-•	Kasutaja saab näha enda lisatud kuulutusi ajalises järjestuses
-•	Kasutaja saab näha kõiki lisatud kuulutusi ajalises järjestuses
-Keskkonnanõuded:
-•	Esimeses iteratsioonis puuduvad
-Ärinõuded:
-•	Korraga saab Kasutaja lisada ühte kuulutust
-•	Kasutajal saab korraga olla 10 aktiivset kuulutust
+## Funktsionaalsed ja mittefunktsionaalsed nõuded:  
+•	Tarkvara peab olema veebipõhine  
+•	Süsteem peab võimaldama kasutajal lisada kuulutusi  
+•	Kasutaja lisatud kuulutused salvestatakse andmebaasi  
+•	Kasutaja saab näha enda lisatud kuulutusi ajalises järjestuses  
+•	Kasutaja saab näha kõiki lisatud kuulutusi ajalises järjestuses  
+
+## Keskkonnanõuded:  
+•	Esimeses iteratsioonis puuduvad  
+
+##Ärinõuded:
+
+•	Korraga saab Kasutaja lisada ühte kuulutust  
+•	Kasutajal saab korraga olla 10 aktiivset kuulutust  
 User story’d ja taskid:
 •	Kasutajana soovin, et veebileht oleks arusaadav ja atraktiivne
 1.	Veebilehe kujunduse prototüüp --> Kenter (3h)
