@@ -18,13 +18,13 @@
 ##User story’d ja taskid:
 
 •	Kasutajana soovin, et veebileht oleks arusaadav ja atraktiivne  
-1.	Veebilehe kujunduse prototüüp --> Kenter (3h)  
+  -	Veebilehe kujunduse prototüüp --> Kenter (3h)  
 •	Kasutajana saan veebilehel kuulutust lisada  
-1.	Kuulutuse lisamise paigutus, formaat, kujundus --> Epp (3h)  
-2.	Kuulutuse lisamine andmebaasi --> Epp, Allan (5h)  
+  -	Kuulutuse lisamise paigutus, formaat, kujundus --> Epp (3h)  
+  -	Kuulutuse lisamine andmebaasi --> Epp, Allan (5h)  
 •	Kasutajana saan veebilehel kuulutusi vaadata  
-1.	Kuulutuse kuvamise paigutus --> Allan (3h)  
-2.	Kuulutuste andmete saamine andmebaasist --> Kenter (2h)  
+  -	Kuulutuse kuvamise paigutus --> Allan (3h)  
+  -	Kuulutuste andmete saamine andmebaasist --> Kenter (2h)  
 
 ##Raport iga liikme tehtud tööde kohta:
 
