@@ -14,20 +14,26 @@
 
 •	Korraga saab Kasutaja lisada ühte kuulutust  
 •	Kasutajal saab korraga olla 10 aktiivset kuulutust  
-User story’d ja taskid:
-•	Kasutajana soovin, et veebileht oleks arusaadav ja atraktiivne
-1.	Veebilehe kujunduse prototüüp --> Kenter (3h)
-•	Kasutajana saan veebilehel kuulutust lisada
-1.	Kuulutuse lisamise paigutus, formaat, kujundus --> Epp (3h)
-2.	Kuulutuse lisamine andmebaasi --> Epp, Allan (5h)
-•	Kasutajana saan veebilehel kuulutusi vaadata
-1.	Kuulutuse kuvamise paigutus --> Allan (3h)
-2.	Kuulutuste andmete saamine andmebaasist --> Kenter (2h)
-Raport iga liikme tehtud tööde kohta:
-•	Kõik liikmed- veebilehe kujundus, Spring Booti ja Aureliaga tutvumine
-Projekti hetkeseis ning tekkinud probleemid:
-•	On tehtud veebilehe algne kujundus
-•	Iganädalane koostöö
-•	Õppejõu koodinäited ilma kommentaarideta on raskesti jälgitavad
-•	Ei oska back-endiga alustada, sest pole Javat kunagi veebirakenduses kasutanud
+
+##User story’d ja taskid:
+
+•	Kasutajana soovin, et veebileht oleks arusaadav ja atraktiivne  
+1.	Veebilehe kujunduse prototüüp --> Kenter (3h)  
+•	Kasutajana saan veebilehel kuulutust lisada  
+1.	Kuulutuse lisamise paigutus, formaat, kujundus --> Epp (3h)  
+2.	Kuulutuse lisamine andmebaasi --> Epp, Allan (5h)  
+•	Kasutajana saan veebilehel kuulutusi vaadata  
+1.	Kuulutuse kuvamise paigutus --> Allan (3h)  
+2.	Kuulutuste andmete saamine andmebaasist --> Kenter (2h)  
+
+##Raport iga liikme tehtud tööde kohta:
+
+•	Kõik liikmed- veebilehe kujundus, Spring Booti ja Aureliaga tutvumine  
+
+##Projekti hetkeseis ning tekkinud probleemid:
+
+•	On tehtud veebilehe algne kujundus  
+•	Iganädalane koostöö  
+•	Õppejõu koodinäited ilma kommentaarideta on raskesti jälgitavad  
+•	Ei oska back-endiga alustada, sest pole Javat kunagi veebirakenduses kasutanud  
 
