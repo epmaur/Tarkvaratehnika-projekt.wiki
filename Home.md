@@ -17,12 +17,12 @@
 
 ##User story’d ja taskid:
 
-•	Kasutajana soovin, et veebileht oleks arusaadav ja atraktiivne  
+*	Kasutajana soovin, et veebileht oleks arusaadav ja atraktiivne  
   -	Veebilehe kujunduse prototüüp --> Kenter (3h)  
-•	Kasutajana saan veebilehel kuulutust lisada  
+*	Kasutajana saan veebilehel kuulutust lisada  
   -	Kuulutuse lisamise paigutus, formaat, kujundus --> Epp (3h)  
   -	Kuulutuse lisamine andmebaasi --> Epp, Allan (5h)  
-•	Kasutajana saan veebilehel kuulutusi vaadata  
+*	Kasutajana saan veebilehel kuulutusi vaadata  
   -	Kuulutuse kuvamise paigutus --> Allan (3h)  
   -	Kuulutuste andmete saamine andmebaasist --> Kenter (2h)  
 
