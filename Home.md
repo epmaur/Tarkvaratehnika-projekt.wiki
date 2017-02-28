@@ -1,0 +1,2 @@
+# Tere tulemast Discseekeri Wikisse. 
+
