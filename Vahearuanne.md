@@ -10,12 +10,12 @@
 ## Keskkonnanõuded:  
 •	Esimeses iteratsioonis puuduvad  
 
-##Ärinõuded:
+## Ärinõuded:
 
 •	Korraga saab Kasutaja lisada ühte kuulutust  
 •	Kasutajal saab korraga olla 10 aktiivset kuulutust  
 
-##User story’d ja taskid:
+## User story’d ja taskid:
 
 *	Kasutajana soovin, et veebileht oleks arusaadav ja atraktiivne  
   -	Veebilehe kujunduse prototüüp --> Kenter (3h)  
@@ -26,11 +26,11 @@
   -	Kuulutuse kuvamise paigutus --> Allan (3h)  
   -	Kuulutuste andmete saamine andmebaasist --> Kenter (2h)  
 
-##Raport iga liikme tehtud tööde kohta:
+## Raport iga liikme tehtud tööde kohta:
 
 •	Kõik liikmed- veebilehe kujundus, Spring Booti ja Aureliaga tutvumine  
 
-##Projekti hetkeseis ning tekkinud probleemid:
+## Projekti hetkeseis ning tekkinud probleemid:
 
 •	On tehtud veebilehe algne kujundus  
 •	Iganädalane koostöö  
