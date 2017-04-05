@@ -19,8 +19,8 @@
 ## User story’d ja taskid:
 
 *	Kasutajana soovin, et saaksin ketta kaotamise piirkonna rajakaardil märkida  
-  -	Rajakaartide kuvamine --> Epp(5h)  
-  -	Rajakaartide redigeerimine --> Allan(6h)  
+  -	Rajakaartide kuvamine -->Allan(6h)  
+  -	Rajakaartide redigeerimine --> Epp(5h) 
 *	Kasutaja soovin, et saaksin oma kuulutuse juurde kettast pildi lisada   
   -	Kuulutuse juurde pildi lisamise võimalus --> Allan(2h)   
 *	Kasutajana soovin, et saaksin olemasolevaid kuulutusi filtreerida 
