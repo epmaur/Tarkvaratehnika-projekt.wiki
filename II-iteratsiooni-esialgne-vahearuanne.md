@@ -20,11 +20,13 @@
 
 *	Kasutajana soovin, et saaksin ketta kaotamise piirkonna rajakaardil märkida  
   -	Rajakaartide kuvamine -->Allan(6h)  
-  -	Rajakaartide redigeerimine --> Epp(5h) 
+  -	Rajakaartide redigeerimine --> Epp(5h)
+  -     Unit Testid --> Epp(1h)
 *	Kasutaja soovin, et saaksin oma kuulutuse juurde kettast pildi lisada   
   -	Kuulutuse juurde pildi lisamise võimalus --> Allan(2h)   
 *	Kasutajana soovin, et saaksin olemasolevaid kuulutusi filtreerida 
   -	Kuulutuste filtreerimine parameetrite järgi --> Kenter(5h)  
+
 
 ## Raport iga liikme tehtud tööde kohta:
 
