@@ -19,26 +19,26 @@
 ## User story’d ja taskid:
 
 *	Kasutajana soovin, et saaksin ketta kaotamise piirkonna rajakaardil märkida  
-  -	Rajakaartide kuvamine -->Allan(6h)  
-  -	Rajakaartide redigeerimine --> Epp(5h)
+  -	Rajakaartide kuvamine -->Allan, Epp, Kenter(6h)  
+  -	Rajakaartide redigeerimine --> Epp(10h)
 *	Kasutaja soovin, et saaksin oma kuulutuse juurde kettast pildi lisada   
-  -	Kuulutuse juurde pildi lisamise võimalus --> Allan(2h)   
+  -	Kuulutuse juurde pildi lisamise võimalus --> Allan(15h)   
 *	Kasutajana soovin, et saaksin olemasolevaid kuulutusi filtreerida 
-  -	Kuulutuste filtreerimine parameetrite järgi --> Kenter(5h)  
+  -	Kuulutuste filtreerimine parameetrite järgi --> Kenter(12h)  
 
 
 ## Raport iga liikme tehtud tööde kohta:
 
-•	Allan- rajakaartide kuvamine peaaegu valmis  
-•       Kenter- parameetrite järgi filtreerimine poole peal  
-•       Epp- rajakaartide redigeerimine peaaegu valmis  
+•	Allan- kasutaja pildi lisamine, kuvamine tehtud, rajakaardi salvestamine poole peal  
+•       Kenter- parameetrite järgi filtreerimine valmis  
+•       Epp- rajakaartide redigeerimine valmis, unittestid tehtud  
 
 
 ## Projekti hetkeseis ning tekkinud probleemid:
-
-•	Rajakaartide kuvamine on peaaegu valmis, on vaja välja mõelda, kuidas saaks kasutaja poolt lisatud pilte ja redigeeritud rajakaarte salvestada.  
-•       Ühe parameetriga kuulutuste filtreerimine on selge, kuid ei saa aru, kuidas peaks mitut kombineerima  
-•       Rajakaardi redigeerimine töötab html ja jquery peal, kuid Aureliasse ümber tõstes on probleeme   
+•       Kasutaja saab kuulutuse juurde lisada kettast pildi, mis kuvatakse kuulutusega koos  
+•       Filtreerimine töötab  
+•       Rajakaardi redigeerimine töötab 
+•       Rajakaardi salvestamine poole peal- teame, kuidas teha, aga ei jõudnud õigeks ajaks valmis
 •       Internetis vähe abi Aurelia ja Spring Booti teemadel  
   
 
