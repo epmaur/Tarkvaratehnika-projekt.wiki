@@ -1,1 +1,1 @@
-![](https://github.com/epmaur/Tarkvaratehnika-projekt/blob/master/DS%20throwback.png)
+![](https://github.com/epmaur/Tarkvaratehnika-projekt/blob/master/DS%202ite%20Retro.png)
