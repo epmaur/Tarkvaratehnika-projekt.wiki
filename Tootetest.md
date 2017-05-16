@@ -7,4 +7,5 @@ Järgnevalt on välja toodud küsimused koos vastustega:
 ![](https://github.com/epmaur/Tarkvaratehnika-projekt/blob/master/forms1.PNG)
 
 2. Kas olete rahul praeguse Facebooki grupiga, kuhu kaotatud/leitud ketaste kuulutused lisatakse?
-![](http://imgur.com/a/A5nn3)
+
+![](https://github.com/epmaur/Tarkvaratehnika-projekt/blob/master/forms2.PNG)
