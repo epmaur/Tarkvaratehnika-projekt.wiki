@@ -3,7 +3,8 @@ Tootetesti puhul viisime läbi küsitluse, mis on koostatud google formsis. Küs
 Järgnevalt on välja toodud küsimused koos vastustega:
 
 1. Kas oleks vaja eraldi kaotatud/leitud ketaste kuulutusteportaali, kus saab: otsida kettaid vastavalt, kas on leitud või kaotatud; otsida kettaid ketta nime, kaotatud raja ja värvi järgi ning märkida leitud või kaotatud ketta asukohta kaardil?
-![](http://imgur.com/a/HZdt0)
+
+![](https://github.com/epmaur/Tarkvaratehnika-projekt/blob/master/forms1.PNG)
 
 2. Kas olete rahul praeguse Facebooki grupiga, kuhu kaotatud/leitud ketaste kuulutused lisatakse?
 ![](http://imgur.com/a/A5nn3)
