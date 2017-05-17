@@ -24,9 +24,8 @@
   -	Redigeeritud pildi lisamine kuulutuse juurde --> Isik(10h)
 *	Kasutaja soovin, et saaksin oma kuulutust kustutada.
   -	Lisatud kuulutuse kustutamine --> Isik(15h)   
-*	Kasutajana soovin, et antud portaal näeks kujunduse poole pealt hea välja.
-  -     Veebilehe kujunduse täiendamine --> Isik(12h)  
-
+*	Kasutaja soovin, et antud portaal näeks kujunduse poole pealt hea välja.
+  -	Veebilehe kujunduse täiendamine --> Isik(15h)   
 
 ## Raport iga liikme tehtud tööde kohta:
 
