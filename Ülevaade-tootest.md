@@ -5,6 +5,5 @@ Antud portaal on suunatud inimestele, kes ei ole rahul hetkel olemasolevate lahe
 # Miks me erineme?
 Meie eelised olemasolevate lahenduste ees:
 Kuulutuse otsimine olemasolevate parameetrite kaudu (rada, ketta värv, ketta nimi)
-Rajakaardil kaotatud/leitud ketta asukoha märkimine
-
+Rajakaardil kaotatud/leitud ketta asukoha märkimine.
 
