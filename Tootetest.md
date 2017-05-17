@@ -10,4 +10,4 @@ Järgnevalt on välja toodud küsimused koos vastustega:
 
 ![](https://github.com/epmaur/Tarkvaratehnika-projekt/blob/master/Küs2.PNG)
 
-**Järeldus:** Antud kuulutuseportaali järgi tuntakse huvi ning võib järeldada, et inimeste seas leiaks kasutust. Samas saab ka järeldada, et hetkel olemasolevate võimalusega facebooki grupi näol, saadakse ka hakkama.
+**Järeldus:** Võib järeldada, et praegused Facebooki grupid töötavad üsna hästi, kuid sellegipoolest oleks suurem osa kasutajatest huvitatud organiseeritumast ja rohkemate võimalustega veebilehest.
