@@ -20,18 +20,18 @@
 ## User story’d ja taskid:
 
 *	Kasutajana soovin, et saaksin redigeeritud kaardi salvestada oma kuulutuse juurde.  
-  -	Redigeeritud pildi salvestamine --> Isik(6h)  
-  -	Redigeeritud pildi lisamine kuulutuse juurde --> Isik(10h)
+  -	Redigeeritud pildi salvestamine --> Epp(8h)  
+  -	Redigeeritud pildi lisamine kuulutuse juurde --> Epp(3h)
 *	Kasutaja soovin, et saaksin oma kuulutust kustutada.
-  -	Lisatud kuulutuse kustutamine --> Isik(15h)   
+  -	Lisatud kuulutuse kustutamine --> Kenter(6h)   
 *	Kasutaja soovin, et antud portaal näeks kujunduse poole pealt hea välja.
-  -	Veebilehe kujunduse täiendamine --> Isik(15h)   
+  -	Veebilehe kujunduse täiendamine --> Allan(5h)   
 
 ## Raport iga liikme tehtud tööde kohta:
 
-* Allan- 
-* Kenter- 
-* Epp- 
+* Allan- Veebilehe kujunduse täiendus
+* Kenter- Kuulutuse kustutamine
+* Epp- Redigeeritud pildi salvestamine ja kuulutuse juurde lisamine
 
 
 ## Projekti hetkeseis ning tekkinud probleemid:
