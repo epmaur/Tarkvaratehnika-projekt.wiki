@@ -20,12 +20,12 @@
 ## User story’d ja taskid:
 
 *	Kasutajana soovin, et saaksin redigeeritud kaardi salvestada oma kuulutuse juurde.  
-  -	TASK1 --> Isik(6h)  
-  -	TASK2 --> Isik(10h)
+  -	Redigeeritud pildi salvestamine --> Isik(6h)  
+  -	Redigeeritud pildi lisamine kuulutuse juurde --> Isik(10h)
 *	Kasutaja soovin, et saaksin oma kuulutust kustutada.
-  -	TASK3 --> Isik(15h)   
+  -	Lisatud kuulutuse kustutamine --> Isik(15h)   
 *	Kasutajana soovin, et antud portaal näeks kujunduse poole pealt hea välja.
-  -	TASK4 --> Isik(12h)  
+  -     Veebilehe kujunduse täiendamine --> Isik(12h)  
 
 
 ## Raport iga liikme tehtud tööde kohta:
